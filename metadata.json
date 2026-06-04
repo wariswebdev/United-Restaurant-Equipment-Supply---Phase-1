@@ -1,0 +1,6 @@
+{
+  "name": "United Restaurant Equipment Supply",
+  "description": "A premium B2B digital showroom and quote request engine for heavy-duty commercial kitchen equipment and supply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
